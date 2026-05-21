@@ -1,0 +1,6 @@
+for i in {1..10}, do
+    ./easyrsa build-client full USR$i nopass
+done
+
+#10 users will be created with their own certificate and key
+#You just have first imported your CA
